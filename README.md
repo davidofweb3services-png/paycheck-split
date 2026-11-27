@@ -2,6 +2,8 @@
 
 A mobile-first budgeting web app that splits every paycheck into percentage buckets the moment it arrives, then tracks what is left in each one.
 
+**Live app:** https://paycheck-split-iota.vercel.app
+
 Most budget apps think in months and categories. People paid weekly or bi-weekly, like students and shift workers, think in paychecks. Paycheck Split is built around that.
 
 | Onboarding | Dashboard | Log paycheck | CSV import | Reports |
