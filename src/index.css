@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --color-ground: #f6f6f3;
+  --color-ink: #16181d;
+  --color-muted: #5b616e;
+  --color-body: #3d424c;
+  --color-line: #e2e2dc;
+  --color-soft: #ececE6;
+  --color-brand: #0f766e;
+  --color-brand-dark: #115e59;
+  --color-brand-tint: #e3f2ef;
+  --color-warn: #b45309;
+  --color-warn-bg: #fff4e5;
+  --color-warn-line: #f5c77e;
+  --color-danger: #b42318;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-ground);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    font: inherit;
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+}
